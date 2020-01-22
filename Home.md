@@ -6,6 +6,7 @@ _This is the Wiki of **_OpenPTrack_SciArt_v1_** for artists and researchers, who
 
 
 * **NVIDIA CUDA Toolkit:** https://developer.nvidia.com/cuda-downloads
+>[CUDA _index](https://docs.nvidia.com/cuda/cuda-installation-guide-microsoft-windows/index.html)
 
 > _**Issue**_: Failure to install CUDA on Windows;
 >>**_Solution_**:
